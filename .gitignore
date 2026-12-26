@@ -1,26 +1,111 @@
-# KiCad local history (contains its own nested .git) and automatic backups
+# =====================================================================
+# KiCad
+# =====================================================================
+# Local history (contains its own nested .git repo) and automatic backups
 .history/
 *-backups/
+_autosave-*
+\#auto_saved_files\#
+
+# Per-user project state (open files, layer visibility, zoom, etc.)
 *.kicad_prl
-fp-info-cache
+
+# Lock files
 *.lck
 ~*.lck
-_autosave-*
-*-bak
+
+# Backup / save copies
 *.bak
+*.bck
+*-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_sym-bak
+*.kicad_mod-bak
+*.sch-bak
 *-save.kicad_pcb
+*-save.kicad_sch
 *-save.pro
-\#auto_saved_files#
+*.000
+*.tmp
+*~
 
-# FreeCAD backups
+# Caches
+fp-info-cache
+*.kicad_sym.cache
+*-cache.lib
+*-rescue.lib
+*-rescue.dcm
+*-rescue.kicad_sym
+
+# Generated reports, netlists and autorouter files
+*.rpt
+*-erc.json
+*-drc.json
+*.net
+*.dsn
+*.ses
+
+# =====================================================================
+# FreeCAD
+# =====================================================================
+# Backup files (Name.FCBak, Name.20260101-120000.FCBak, legacy Name.FCStd1, ...)
 *.FCBak
+*.FCStd[0-9]
+*.FCStd[0-9][0-9]
+*.FCStd.bak
+# Macro byte-code
+__pycache__/
+*.py[cod]
 
-# ESPHome build output and secrets
+# =====================================================================
+# ESPHome / PlatformIO
+# =====================================================================
+# Build output, compiled firmware and dashboard storage
 .esphome/
-secrets.yaml
+.pio/
+.pioenvs/
+.piolibdeps/
+.platformio/
+.clang_complete
+.gcc-flags.json
+*.uf2
+*.elf
+*.bin
 
-# OS junk
-._*
-.DS_Store
+# Secrets (Wi-Fi passwords, API keys, OTA passwords): keep secrets.yaml.example
+secrets.yaml
+secrets.*.yaml
+!secrets.yaml.example
+
+# Python virtual environments used to run ESPHome
+venv/
+.venv/
+env/
+
+# =====================================================================
+# Editors / IDEs
+# =====================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+
+# =====================================================================
+# Operating system junk
+# =====================================================================
+# Windows
 Thumbs.db
+ehthumbs.db
 desktop.ini
+$RECYCLE.BIN/
+*.lnk
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+# Linux
+.directory
+.Trash-*
