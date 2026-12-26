@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "W5500_Module") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Footprints/W5500_Module.pretty") (options "") (descr "Shared: WIZnet W5500 Ethernet module"))
+	(lib (name "Phoenix_GMKDS") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Footprints/Phoenix_GMKDS.pretty") (options "") (descr "Shared: Phoenix Contact GMKDS terminal blocks"))
+	(lib (name "Hongfa") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Footprints/Hongfa.pretty") (options "") (descr "Shared: Hongfa relays"))
+)

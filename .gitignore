@@ -1,0 +1,26 @@
+# KiCad local history (contains its own nested .git) and automatic backups
+.history/
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.lck
+~*.lck
+_autosave-*
+*-bak
+*.bak
+*-save.kicad_pcb
+*-save.pro
+\#auto_saved_files#
+
+# FreeCAD backups
+*.FCBak
+
+# ESPHome build output and secrets
+.esphome/
+secrets.yaml
+
+# OS junk
+._*
+.DS_Store
+Thumbs.db
+desktop.ini
