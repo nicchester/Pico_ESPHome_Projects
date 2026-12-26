@@ -8,17 +8,22 @@ A family of Raspberry Pi Pico W based boards for ESPHome / Home Assistant.
 | `Quad_Switch/` | Four-relay switch board |
 | `MultiIO/` | Multi-I/O board |
 | `Motion_Sensor/` | Motion sensor board |
-| `Libraries/` | Shared custom KiCad symbols (`Symbols/`) and footprints (`Footprints/`) |
 | `Mechanical/` | Shared mechanical parts (e.g. DIN rail holder) |
 
 ## Opening the projects
 
-The projects are made with KiCad 10. Open the `.kicad_pro` file in a project folder. Each project's
-`sym-lib-table` and `fp-lib-table` point at the shared libraries with
-`${KIPRJMOD}/../Libraries/...`, so keep the repository folder structure as it is.
+The projects are made with KiCad 10. The custom symbols and footprints come from a separate library
+repo, `nickicadlib`. Clone it **next to** this repository:
 
-To add a new shared part, put it in `Libraries/` and add it to the library tables of the projects
-that need it.
+```
+kicad/
+├── nickicadlib/
+└── Pico_ESPHome_Devices/
+```
+
+Each project's `sym-lib-table` and `fp-lib-table` use paths like
+`${KIPRJMOD}/../../nickicadlib/...`. Open the `.kicad_pro` file in a project folder and the
+libraries will load.
 
 ESPHome configs live in each project's `YAML/` folder. Credentials go in a `secrets.yaml` next to
 the config (gitignored). Copy `secrets.yaml.example` to start one.

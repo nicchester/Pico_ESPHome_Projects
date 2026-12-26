@@ -1,5 +1,5 @@
 (sym_lib_table
 	(version 7)
-	(lib (name "W5500_Module") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Symbols/W5500_Module.kicad_sym") (options "") (descr "Shared: WIZnet W5500 Ethernet module"))
-	(lib (name "Hongfa") (type "KiCad") (uri "${KIPRJMOD}/../Libraries/Symbols/Hongfa.kicad_sym") (options "") (descr "Shared: Hongfa relays"))
+	(lib (name "W5500_Module") (type "KiCad") (uri "${KIPRJMOD}/../../nickicadlib/Symbols/W5500_Module.kicad_sym") (options "") (descr "nickicadlib: WIZnet W5500 Ethernet module"))
+	(lib (name "Hongfa") (type "KiCad") (uri "${KIPRJMOD}/../../nickicadlib/Symbols/Hongfa.kicad_sym") (options "") (descr "nickicadlib: Hongfa relays"))
 )
